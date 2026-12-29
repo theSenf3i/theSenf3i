@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Arthur Pereira Costa - Hardware Diagnostics, Python and Practical AI Tooling">
+  <defs>
+    <pattern id="dot-grid-light" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#cbd5e1"/>
+    </pattern>
+    <radialGradient id="glow-light" cx="76%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#0284c7" stop-opacity="0.10"/>
+      <stop offset="60%" stop-color="#e2e8f0" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#f8fafc" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent-bar-light" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0284c7"/>
+      <stop offset="50%" stop-color="#16a34a"/>
+      <stop offset="100%" stop-color="#d97706"/>
+    </linearGradient>
+    <style>
+      .flow {
+        stroke-dasharray: 4 10;
+        animation: signalFlow 2.8s linear infinite;
+      }
+      .pulse {
+        animation: nodePulse 2.8s ease-in-out infinite;
+      }
+      .pulse-delay-1 {
+        animation-delay: 0.4s;
+      }
+      .pulse-delay-2 {
+        animation-delay: 0.9s;
+      }
+      @keyframes signalFlow {
+        from { stroke-dashoffset: 28; }
+        to { stroke-dashoffset: 0; }
+      }
+      @keyframes nodePulse {
+        0%, 100% { opacity: 0.55; }
+        50% { opacity: 1; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .flow, .pulse {
+          animation: none !important;
+        }
+      }
+    </style>
+  </defs>
+
+  <rect width="1200" height="300" fill="#f1f5f9"/>
+  <rect x="12" y="12" width="1176" height="276" rx="16" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="12" y="12" width="1176" height="276" rx="16" fill="url(#dot-grid-light)" opacity="0.65"/>
+  <rect x="12" y="12" width="1176" height="276" rx="16" fill="url(#glow-light)"/>
+  <rect x="56" y="42" width="128" height="3" rx="1.5" fill="url(#accent-bar-light)"/>
+
+  <!-- Left copy -->
+  <text x="56" y="74" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="1.4" fill="#0284c7">SAO PAULO, BRAZIL // COMPUTER ENGINEERING @ UNASP</text>
+  <text x="56" y="130" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="44" font-weight="800" letter-spacing="-1" fill="#0f172a">Arthur Pereira Costa</text>
+  <text x="56" y="166" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17.5" font-weight="400" fill="#334155">Hardware Diagnostics, Python &amp; Practical AI Tooling</text>
+  <text x="56" y="200" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" fill="#475569">Desktop &amp; Notebook Hardware (2020+)  |  Python  |  MCP &amp; Graphs</text>
+
+  <!-- Feature pills -->
+  <rect x="56" y="224" width="146" height="28" rx="7" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="129" y="242" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#0369a1">Hardware (2020+)</text>
+
+  <rect x="212" y="224" width="132" height="28" rx="7" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="278" y="242" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#15803d">Python &amp; CLIs</text>
+
+  <rect x="354" y="224" width="150" height="28" rx="7" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="429" y="242" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#b45309">AI Tooling / MCP</text>
+
+  <!-- Right technical schematic -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M 762 150 L 808 150" stroke="#cbd5e1" stroke-width="2"/>
+    <path d="M 934 150 C 961 150, 961 72, 988 72" stroke="#bae6fd" stroke-width="2"/>
+    <path d="M 934 150 L 988 150" stroke="#bbf7d0" stroke-width="2"/>
+    <path d="M 934 150 C 961 150, 961 228, 988 228" stroke="#fde68a" stroke-width="2"/>
+
+    <path class="flow" d="M 762 150 L 808 150" stroke="#64748b" stroke-width="2"/>
+    <path class="flow" d="M 934 150 C 961 150, 961 72, 988 72" stroke="#0284c7" stroke-width="2"/>
+    <path class="flow" d="M 934 150 L 988 150" stroke="#16a34a" stroke-width="2"/>
+    <path class="flow" d="M 934 150 C 961 150, 961 228, 988 228" stroke="#d97706" stroke-width="2"/>
+  </g>
+
+  <circle class="pulse" cx="808" cy="150" r="3" fill="#64748b"/>
+  <circle class="pulse" cx="988" cy="72" r="3" fill="#0284c7"/>
+  <circle class="pulse pulse-delay-1" cx="988" cy="150" r="3" fill="#16a34a"/>
+  <circle class="pulse pulse-delay-2" cx="988" cy="228" r="3" fill="#d97706"/>
+
+  <!-- Node: Hardware -->
+  <rect x="648" y="124" width="114" height="52" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+  <text x="705" y="146" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#0f172a">Hardware</text>
+  <text x="705" y="162" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#475569">2020+ root cause</text>
+
+  <!-- Node: Center Hub -->
+  <rect x="808" y="117" width="126" height="66" rx="12" fill="#ffffff" stroke="#0284c7" stroke-width="1.8"/>
+  <text x="871" y="145" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="700" fill="#0284c7">theSenf3i</text>
+  <text x="871" y="165" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#334155">Python + Systems</text>
+
+  <!-- Node: master-router -->
+  <rect x="988" y="49" width="158" height="46" rx="10" fill="#ffffff" stroke="#0284c7" stroke-width="1.5"/>
+  <text x="1067" y="69" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#0369a1">master-router</text>
+  <text x="1067" y="86" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#475569">970 items | 3D</text>
+
+  <!-- Node: AeroLAB -->
+  <rect x="988" y="127" width="158" height="46" rx="10" fill="#ffffff" stroke="#16a34a" stroke-width="1.5"/>
+  <text x="1067" y="147" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#15803d">AeroLAB</text>
+  <text x="1067" y="164" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#475569">Colab GPU hub</text>
+
+  <!-- Node: Patchbay-pro -->
+  <rect x="988" y="205" width="158" height="46" rx="10" fill="#ffffff" stroke="#d97706" stroke-width="1.5"/>
+  <text x="1067" y="225" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#b45309">Patchbay-pro</text>
+  <text x="1067" y="242" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#475569">MCP + Gemini</text>
+</svg>
