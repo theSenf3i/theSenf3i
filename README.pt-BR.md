@@ -1,68 +1,47 @@
 <p align="right">
   <a href="./README.md">English</a> |
-  <a href="./README.pt-BR.md"><strong>Portugues (Brasil)</strong></a>
+  <a href="./README.pt-BR.md"><strong>Português (Brasil)</strong></a>
 </p>
 
+# Arthur Pereira Costa
 
-Estudante de Engenharia de Computacao no UNASP (Sao Paulo, Brasil). Meu ponto mais forte e hardware, junto com Python e ferramentas praticas de IA.
+Estudante de Engenharia de Computação no UNASP, em São Paulo (`theSenf3i`). Guardo aqui meus scripts em Python, ferramentas locais de IA e projetos ligados a hardware.
 
-## Hardware & Pratica Tecnica
+## Projetos
 
-Experiencia pratica desde 2020 diagnosticando, montando, atualizando e dando manutencao em PCs desktop e notebooks. Foco em achar a causa raiz do problema, controle termico e limpeza, montagem limpa e escolha racional de pecas pelo melhor custo-beneficio, transformando sintoma vago em maquina estavel.
+- **[master-router](https://github.com/theSenf3i/master-router)** (Python, v2.1.0): mapeia 970 itens em um grafo determinístico (950 nós, 483 conexões, 84 agentes especialistas) com busca em PT-BR e EN, leitura em 2 níveis e [grafo 3D](https://thesenf3i.github.io/master-router/). Feito para agentes de IA pararem de ignorar skills locais ou ler manuais inteiros em tarefas simples.
+- **[AeroLAB](https://github.com/theSenf3i/AeroLAB)** (Python, release Windows v1.0.1): interface desktop sobre o `google-colab-cli` com saldo de Compute Units, uso de VRAM, atalhos para Hugging Face, logs ao vivo e modo `--demo`.
+- **[Patchbay-pro](https://github.com/theSenf3i/Patchbay-pro)** (TypeScript, MCP, extensão Chrome): liga uma aba já logada do `gemini.google.com` aos arquivos locais via Side Panel IDE e servidor MCP local, com `/master-router` integrado e preview de diff antes de gravar no disco.
+- **[arthec-site](https://github.com/theSenf3i/arthec-site)** (React 19, Vite 7, Tailwind CSS v4, Docker/Nginx): site e montador interativo de briefing técnico rodando em [arthec.shop](https://arthec.shop/).
 
 <details>
-<summary>Diagnostico, termica e fluxo de montagem</summary>
+<summary>Notas técnicas</summary>
 
-- **Diagnostico por causa raiz:** isolar passo a passo falhas de instabilidade, energia, armazenamento, memoria ou driver em vez de sair trocando peca no chute.
-- **Termica e limpeza:** higienizacao interna completa, troca de pasta termica, revisao de fluxo de ar e checagem de temperatura sob carga.
-- **Montagem limpa:** organizacao de cabos, fixacao correta, ajustes basicos de BIOS e validacao pos-montagem.
-- **Upgrades e escolha de pecas:** dimensionar componentes de acordo com o uso real e o orcamento, evitando gargalo e gasto desnecessario.
+- **master-router:** o `route_lookup.py` lê `SKILL_GRAPH.json` e `CATALOGO_INDEX.json` localmente sem chamadas de LLM no roteamento, seguindo arestas `composes_with`, `references` e `supersedes`. Regras curtas `[card]` ficam inline; guias `[full-read]` entram sob demanda nos Tiers 1, 2 e 3.
+- **AeroLAB:** acompanha saldo e consumo de Compute Units (`CU/hr`), detecta a GPU via `nvidia-smi`, observa manifestos `.colab-model.json` em `models/` via SSE e guarda o token do Hugging Face localmente com mascaramento automático nos logs.
+- **Patchbay-pro:** expõe `route_skills` e `bundle_master_router` na extensão, via `--stdio` e em `POST /mcp`, com atalho `Ctrl+Shift+M` no Gemini Web.
+- **arthec-site:** roda Nginx em Docker como usuário não privilegiado (`UID 101`) na porta `8080`, com imagens base fixadas por digest `@sha256:`, `server_tokens off`, apenas `GET`/`HEAD`, headers de segurança e `Cache-Control: no-cache` em `/index.html`.
 
 </details>
 
-## O que eu construo
+## Hardware
 
-- **Ferramentas de IA e fluxos de agentes:** roteamento deterministico em grafo, servidores MCP e utilitarios locais para deixar a IA mais direta e confiavel.
-- **Python e automacao:** scripts, CLIs e ferramentas leves para resolver gargalos reais do dia a dia.
-- **Entrega de produto:** aplicacoes web e desktop especificadas, revisadas, testadas e colocadas no ar.
-
-## Projetos em Destaque
-
-Destaque interativo: navegue pelo grafo 3D ao vivo do [master-router em thesenf3i.github.io/master-router](https://thesenf3i.github.io/master-router/).
-
-| Projeto | O que e | Stack / Formato |
-|---|---|---|
-| [master-router](https://github.com/theSenf3i/master-router) | Roteador deterministico em grafo para skills e agentes de IA (970 itens, PT-BR e EN, leitura em 2 niveis e [grafo 3D interativo](https://thesenf3i.github.io/master-router/)) | Python, GitHub Pages, v2.1.0 |
-| [AeroLAB](https://github.com/theSenf3i/AeroLAB) | Hub desktop para Google Colab CLI com telemetria GPU/VRAM, integracao Hugging Face, logs ao vivo e modo demo | Python, Release Windows v1.0.1 |
-| [Patchbay-pro](https://github.com/theSenf3i/Patchbay-pro) | Side Panel IDE e servidor MCP local para Gemini Web com integracao nativa ao `/master-router` e preview de diff antes de salvar | TypeScript, MCP, Extensao Chrome |
-| [arthec-site](https://github.com/theSenf3i/arthec-site) | Site institucional e montador de briefing tecnico em producao em [arthec.shop](https://arthec.shop/) | React, Vite, Tailwind, Docker/Nginx |
+Desde 2020 eu abro, diagnostico, monto e modifico PCs desktop e notebooks. Esse hábito influencia como eu depuro software: testar uma hipótese de cada vez e confiar no comportamento medido sob carga real.
 
 <details>
-<summary>Notas tecnicas de cada projeto</summary>
+<summary>Anotações de bancada</summary>
 
-- **master-router:** script deterministico sobre um grafo estruturado (`SKILL_GRAPH.json`) sem gastar chamada de LLM no roteamento, separando regras curtas `[card]` inline de referencias completas `[full-read]` sob demanda. Inclui visualizacao 3D interativa publicada no GitHub Pages.
-- **AeroLAB:** transforma o fluxo do Google Colab CLI em um hub desktop com visibilidade real: leitura de GPU/VRAM, integracao com Hugging Face, logs ao vivo e modo demo para testar a interface sem sessao ativa.
-- **Patchbay-pro:** conecta o Gemini Web ao fluxo local de projeto via Side Panel IDE e servidor MCP local, com suporte nativo ao `/master-router` e preview de diff antes de gravar arquivos.
-- **arthec-site:** frontend em Vite, React e Tailwind CSS, empacotado com Docker e servido via Nginx com headers de seguranca configurados em producao em `arthec.shop`.
+- Isolar falhas de energia, memória, armazenamento, driver e temperatura antes de trocar qualquer peça.
+- Checar temperatura sob carga contínua depois de limpeza ou troca de pasta térmica, não só em repouso.
+- Verificar folga das ventoinhas, passagem de cabos, ajustes básicos de BIOS e estabilidade depois de montar.
+- Escolher upgrade pelo gargalo real (folga de fonte, VRM e slots da placa-mãe, espaço físico e uso).
 
 </details>
 
-## Perfil Tecnico
+## Ferramentas
 
-- **Ponto forte na pratica:** diagnostico, montagem, manutencao, upgrades, controle termico e consultoria de hardware para PCs e notebooks.
-- **Linguagem principal:** Python.
-- **Ferramentas e conceitos:** Git/GitHub, MCP (Model Context Protocol), grafos de roteamento, CLI, nocoes de Docker/Nginx.
-- **Stack de produto com apoio de IA:** TypeScript/React, Vite, Electron e web entregues via especificacao, revisao e verificacao.
+Trabalho direto com hardware de PC, Python (CLIs, automação e grafos), Git/GitHub, servidores MCP e configuração de Docker/Nginx. Em interfaces web e desktop (TypeScript/React, Vite, Electron), uso IA para acelerar a implementação, revisando diffs e testando o build real antes de subir.
 
-<details>
-<summary>Como separo dominio pratico de stacks com apoio de IA</summary>
+---
 
-Hardware e scripts em Python sao o que eu diagnostico e escrevo diretamente. Em entregas de frontend, TypeScript, Electron e containerizacao web, uso IA como apoio de implementacao, mantendo o controle sobre especificacao, restricoes tecnicas, revisao de diff e verificacao real antes de publicar.
-
-</details>
-
-## Links
-
-- LinkedIn: [linkedin.com/in/arthec](https://www.linkedin.com/in/arthec/)
-- ARTHEC: [arthec.shop](https://arthec.shop/)
-- Email: `arthur.p.costa@mail.com`
+`arthur.p.costa@mail.com` | [arthec.shop](https://arthec.shop/) | [LinkedIn](https://www.linkedin.com/in/arthec/)
