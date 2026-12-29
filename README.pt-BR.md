@@ -3,24 +3,6 @@
   <a href="./README.pt-BR.md"><strong>Portugues (Brasil)</strong></a>
 </p>
 
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
-  <img alt="Arthur Pereira Costa - Diagnostico de Hardware, Python e Ferramentas de IA" src="./assets/banner-light.svg" width="100%">
-</picture>
-
-<br/><br/>
-
-![Local](https://img.shields.io/badge/Local-Sao_Paulo%2C_BR-0f172a?style=flat-square)
-![Base](https://img.shields.io/badge/Base-Hardware_%26_Python-334155?style=flat-square)
-[![Grafo 3D](https://img.shields.io/badge/Grafo_3D-master--router-0284c7?style=flat-square)](https://thesenf3i.github.io/master-router/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectar-16a34a?style=flat-square)](https://www.linkedin.com/in/arthec/)
-
-</div>
-
----
 
 Estudante de Engenharia de Computacao no UNASP (Sao Paulo, Brasil). Meu ponto mais forte e hardware, junto com Python e ferramentas praticas de IA.
 
