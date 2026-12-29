@@ -26,18 +26,7 @@ Computer Engineering student at UNASP in São Paulo. I keep my Python scripts, l
 
 ## Hardware
 
-Since 2020 I have been opening up, diagnosing, building, and modifying desktop PCs and notebooks. That habit carries straight into how I debug software: test one hypothesis at a time and trust what actually shows up in real tests.
-
-<details>
-<summary>Bench notes</summary>
-
-- **Intermittent faults and no-POST:** I read POST codes, trace crashes through `WHEA` (`WHEA_UNCORRECTABLE_ERROR`), run `MemTest86` and `OCCT` to separate a bad stick from a memory controller (IMC) fault, watch voltage droop under load, and check real NVMe health (SMART attributes, controller state, and NAND throttling) before writing off a motherboard or CPU.
-- **Thermals and power under load:** I track hotspot, core-to-core delta, effective vs. nominal clock, and `PROCHOT`, VRM, and `PL1`/`PL2` throttling flags in HWiNFO64. When a teardown is needed, I check die/IHS mounting pressure and thermal pad thickness and contact across VRMs and VRAM.
-- **BIOS, memory, and voltage:** BIOS/UEFI updates and recovery, XMP/EXPO profile tuning, undervolting, and power limits (PBO and voltage-frequency curves) tested until the machine holds real load without crashing.
-- **Drivers, latency, and boot:** chasing `DPC latency` spikes, driver conflicts, and ACPI table errors, recovering corrupted UEFI/GPT bootloaders, and trimming unnecessary background services from the OS.
-
-</details>
-
+Since 2020 I have been opening up, diagnosing, building, and modifying desktop PCs and notebooks.
 ## Tools
 
 I love hardware and work with Python (CLIs, automation, and graphs) and MCP servers. I use AI to speed up developing my projects, but I always review diffs and properly test everything before pushing.
