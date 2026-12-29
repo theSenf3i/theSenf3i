@@ -70,7 +70,7 @@ Interactive highlight: explore the live 3D graph of [master-router at thesenf3i.
 - **Hands-on strength:** PC and notebook hardware diagnostics, assembly, maintenance, upgrades, thermal tuning, and parts consulting.
 - **Primary programming language:** Python.
 - **Tooling & concepts:** Git/GitHub, MCP (Model Context Protocol), deterministic routing graphs, CLI workflows, Docker/Nginx basics.
-- **AI-assisted product stack:** TypeScript/React, Vite, Electron, and web styling delivered through specification, review, and verification. I do not pretend to write these stacks from scratch by hand.
+- **AI-assisted product stack:** TypeScript/React, Vite, Electron, and web styling delivered through specification, review, and verification.
 
 <details>
 <summary>How I separate hands-on mastery from AI-assisted stacks</summary>

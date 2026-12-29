@@ -70,7 +70,7 @@ Destaque interativo: navegue pelo grafo 3D ao vivo do [master-router em thesenf3
 - **Ponto forte na pratica:** diagnostico, montagem, manutencao, upgrades, controle termico e consultoria de hardware para PCs e notebooks.
 - **Linguagem principal:** Python.
 - **Ferramentas e conceitos:** Git/GitHub, MCP (Model Context Protocol), grafos de roteamento, CLI, nocoes de Docker/Nginx.
-- **Stack de produto com apoio de IA:** TypeScript/React, Vite, Electron e web entregues via especificacao, revisao e verificacao, sem fingir que domino essas linguagens na mao.
+- **Stack de produto com apoio de IA:** TypeScript/React, Vite, Electron e web entregues via especificacao, revisao e verificacao.
 
 <details>
 <summary>Como separo dominio pratico de stacks com apoio de IA</summary>
