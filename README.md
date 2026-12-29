@@ -3,25 +3,6 @@
   <a href="./README.pt-BR.md">Portugues (Brasil)</a>
 </p>
 
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
-  <img alt="Arthur Pereira Costa - Hardware Diagnostics, Python and Practical AI Tooling" src="./assets/banner-light.svg" width="100%">
-</picture>
-
-<br/><br/>
-
-![Location](https://img.shields.io/badge/Location-Sao_Paulo%2C_BR-0f172a?style=flat-square)
-![Core](https://img.shields.io/badge/Core-Hardware_%26_Python-334155?style=flat-square)
-[![Interactive 3D Graph](https://img.shields.io/badge/3D_Graph-master--router-0284c7?style=flat-square)](https://thesenf3i.github.io/master-router/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-16a34a?style=flat-square)](https://www.linkedin.com/in/arthec/)
-
-</div>
-
----
-
 Computer Engineering student at UNASP (Sao Paulo, Brazil). Strongest on the hardware side, working with Python and practical AI tooling.
 
 ## Hardware & Technical Work
