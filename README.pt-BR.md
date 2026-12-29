@@ -26,17 +26,7 @@ Estudante de Engenharia de Computação no UNASP, em São Paulo. Guardo aqui meu
 
 ## Hardware
 
-Desde 2020 eu abro, diagnostico, monto e modifico PCs desktop e notebooks. Esse hábito vai direto para como eu depuro software: testar uma hipótese por vez e confiar no que apareceu medido na prática.
-
-<details>
-<summary>Anotações de bancada</summary>
-
-- **Falhas intermitentes e sem vídeo (no-POST):** leio códigos POST, rastreio travamentos via `WHEA` (`WHEA_UNCORRECTABLE_ERROR`), rodo `MemTest86` e `OCCT` para separar defeito de módulo ou do controlador de memória (IMC), olho queda de tensão sob carga e checo saúde real de NVMe (atributos SMART, controladora e throttling de NAND) antes de condenar placa-mãe ou CPU.
-- **Temperatura e energia sob carga:** acompanho no HWiNFO64 o hotspot, o delta entre núcleos, o clock efetivo vs. nominal e as flags de limitação por `PROCHOT`, VRM e `PL1`/`PL2`. Quando precisa abrir, reviso pressão de contato no die/IHS e espessura/assentamento dos thermal pads no VRM e na VRAM.
-- **BIOS, memória e tensão:** faço atualização e recuperação de BIOS/UEFI, acerto de perfis XMP/EXPO, undervolt e limites de potência (PBO e curvas tensão-frequência) testados até segurar carga real sem travar.
-- **Driver, latência e boot:** caço gargalo de `DPC latency`, conflito de driver e erro em tabela ACPI, recupero bootloader UEFI/GPT corrompido e deixo o sistema limpo, sem serviço sobrando em segundo plano.
-
-</details>
+Desde 2020 eu abro, diagnostico, monto e modifico PCs desktop e notebooks.
 
 ## Ferramentas
 
